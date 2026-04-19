@@ -7,8 +7,7 @@ terraform {
       version = "~> 5.0"
     }
   }
-}
 
-provider "aws" {
-  region = var.aws_region
+  # Configure with backend.hcl (see backend.hcl.example). Bootstrap: ../../bootstrap/
+  backend "s3" {}
 }
