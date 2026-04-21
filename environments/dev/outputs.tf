@@ -17,3 +17,13 @@ output "vpc_id" {
   description = "The ID of the VPC"
   value       = module.vpc.vpc_id
 }
+
+output "AWS_ROLE_ARN_TERRAFORM" {
+  description = "IAM Role ARN for GitHub Actions deployments"
+  value       = module.iam.iam_role_arn
+}
+
+output "AWS_ROLE_NAME_TERRAFORM" {
+  description = "IAM Role name for GitHub Actions deployments"
+  value       = module.iam.iam_role_name
+}

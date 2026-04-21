@@ -31,6 +31,7 @@ module "eks" {
       desired_size = var.desired_size
 
       instance_types = [var.node_instance_type]
+      labels         = {} # matches EKS API; avoids stale state vs empty labels
     }
   }
 
